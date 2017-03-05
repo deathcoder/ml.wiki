@@ -10,3 +10,5 @@ A contour plot is a graph that contains many contour lines. A contour line of a 
 
 
 Taking any color and going along the 'circle', one would expect to get the same value of the cost function. For example, the three green points found on the green line above have the same value for J(θ0,θ1) and as a result, they are found along the same line.
+
+![Contour plot](https://github.com/deathcoder/ml/blob/master/img/contour%20plot.png)
